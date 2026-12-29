@@ -21,7 +21,7 @@
 <br/>
 
 <a href="https://techlead187.com"><img src="https://img.shields.io/badge/TECHLEAD%20187-techlead187.com-3ee8f0?style=for-the-badge&labelColor=03060b" alt="techlead187.com" /></a>
-<a href="https://lucid-agents.com"><img src="https://img.shields.io/badge/LUCID%20Agent%20IDE-lucid--agents.com-a06bff?style=for-the-badge&labelColor=03060b" alt="lucid-agents.com" /></a>
+<a href="https://lucid-agents.com/#download"><img src="https://img.shields.io/badge/Download%20LUCID-v2.8.2-a06bff?style=for-the-badge&labelColor=03060b" alt="Download LUCID v2.8.2" /></a>
 <a href="https://aiworkshopapps.com"><img src="https://img.shields.io/badge/C.O.V.E.R.T.-aiworkshopapps.com-4fe08a?style=for-the-badge&labelColor=03060b" alt="aiworkshopapps.com" /></a>
 
 <a href="https://x.com/TechLead187"><img src="https://img.shields.io/badge/@TechLead187-ecf4fa?style=for-the-badge&logo=x&logoColor=ecf4fa&labelColor=03060b&color=1a2230" alt="X @TechLead187" /></a>
@@ -45,7 +45,7 @@ with the evidence leadership needs to approve them. <b>Speed is cheap. Trust is 
 <td align="center" width="20%"><h3>26+</h3><sub>years in uniform<br/>enlisted → senior CW</sub></td>
 <td align="center" width="20%"><h3>IL5</h3><sub>first Google Cloud enclave<br/>for a USAF customer</sub></td>
 <td align="center" width="20%"><h3>2006</h3><sub>AI fielded in combat<br/>350+ soldier task force</sub></td>
-<td align="center" width="20%"><h3>7,300+</h3><sub>tests gating<br/>LUCID Agent IDE</sub></td>
+<td align="center" width="20%"><h3>19,000+</h3><sub>tests gating<br/>LUCID Agent IDE</sub></td>
 <td align="center" width="20%"><h3>202</h3><sub>free certification modules<br/>across 11 curricula</sub></td>
 </tr>
 </table>
@@ -60,8 +60,8 @@ with the evidence leadership needs to approve them. <b>Speed is cheap. Trust is 
 
 **[The AI coding agent leadership can actually approve.](https://lucid-agents.com)**
 
-<a href="https://github.com/mlcyclops/lucidagentide/releases/latest"><img src="https://img.shields.io/github/v/release/mlcyclops/lucidagentide?style=flat-square&label=release&color=a06bff&labelColor=03060b" alt="Latest release" /></a>
-<img src="https://img.shields.io/badge/tests-7%2C300%2B-4fe08a?style=flat-square&labelColor=03060b" alt="7,300+ tests" />
+<a href="https://github.com/mlcyclops/lucidagentide/releases/tag/v2.8.2"><img src="https://img.shields.io/badge/stable-v2.8.2-a06bff?style=flat-square&labelColor=03060b" alt="LUCID v2.8.2 stable release" /></a>
+<img src="https://img.shields.io/badge/tests-19%2C000%2B-4fe08a?style=flat-square&labelColor=03060b" alt="19,000+ tests" />
 <img src="https://img.shields.io/badge/gate-fail--closed-c86be0?style=flat-square&labelColor=03060b" alt="fail-closed" />
 <img src="https://img.shields.io/badge/models-any%2C%20no%20lock--in-3ee8f0?style=flat-square&labelColor=03060b" alt="Any model" />
 <img src="https://img.shields.io/badge/installers-signed%20by%20TECHLEAD%20187-e6c65c?style=flat-square&labelColor=03060b" alt="Signed installers" />
@@ -69,7 +69,11 @@ with the evidence leadership needs to approve them. <b>Speed is cheap. Trust is 
 
 </div>
 
-A **secure-AI application platform**, far beyond a coding agent: build agents and workflows, ground them on your own knowledge, and run them wherever your data is allowed to live, behind a **prompt-injection gate on every tool call that cannot fail open**. Built on [oh-my-pi](https://github.com/can1357/oh-my-pi) (omp).
+**New in [LUCID v2.8.2](https://github.com/mlcyclops/lucidagentide/releases/tag/v2.8.2):** Schedule reports, switch accounts and play audio or video in chat.
+
+**Download:** [Windows](https://github.com/mlcyclops/lucidagentide/releases/latest/download/LucidAgent-Setup.exe) · [Mac (Apple silicon)](https://github.com/mlcyclops/lucidagentide/releases/latest/download/LucidAgent-mac-arm64.pkg) · [Mac (Intel)](https://github.com/mlcyclops/lucidagentide/releases/latest/download/LucidAgent-mac-x64.pkg) · [Linux x64](https://github.com/mlcyclops/lucidagentide/releases/latest/download/LucidAgent-x86_64.AppImage) · [Linux ARM64](https://github.com/mlcyclops/lucidagentide/releases/latest/download/LucidAgent-arm64.AppImage)
+
+Build agents and workflows with the models you choose. Set approval rules, track costs and see which model wrote each line. Built on [oh-my-pi](https://github.com/can1357/oh-my-pi).
 
 <table>
 <tr>
@@ -104,7 +108,7 @@ A **secure-AI application platform**, far beyond a coding agent: build agents an
 <div align="center">
 
 <a href="https://lucid-agents.com/#download"><img src="https://img.shields.io/badge/Download-Windows%20·%20macOS%20·%20Linux-a06bff?style=for-the-badge&labelColor=03060b" alt="Download LUCID" /></a>
-<a href="https://github.com/mlcyclops/lucidagentide/releases/latest"><img src="https://img.shields.io/badge/Release%20notes-latest-3ee8f0?style=for-the-badge&labelColor=03060b" alt="Release notes" /></a>
+<a href="https://github.com/mlcyclops/lucidagentide/releases/tag/v2.8.2"><img src="https://img.shields.io/badge/Release%20notes-v2.8.2-3ee8f0?style=for-the-badge&labelColor=03060b" alt="LUCID v2.8.2 release notes" /></a>
 <a href="https://store.lucid-agents.com/buy"><img src="https://img.shields.io/badge/Plugin%20store-premium-e6c65c?style=for-the-badge&labelColor=03060b" alt="Premium plugin store" /></a>
 
 <sub>Authorizations belong to the AskSage gateway and the accredited clouds, not to LUCID itself.</sub>
